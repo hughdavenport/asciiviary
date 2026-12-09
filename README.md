@@ -85,7 +85,9 @@ From a clone, `uv run asciiviary` does the same.
   `--live`, and a day's worth further on with each day of the fast cycle. Full
   moons near perigee are drawn bigger (supermoons); the second full moon in a
   month is a blue moon. The lit side is the right way round for the
-  hemisphere (from `--location`; southern if none). `o` steps through them.
+  hemisphere (from `--location`; southern if none). `o` steps through them,
+  and `--moon full` (or `waxing-crescent`, `supermoon`, `blue-moon`, ...)
+  starts with the one you want.
 - **Birds react to each other**: a harrier or falcon overhead sends timid
   birds scrambling; a bossy bird (tui, kākā, kea, black-backed gull...) landing
   in a tree chases smaller species off it; flocks arrive and leave together.
